@@ -1,0 +1,5 @@
+names:
+  0: solar_panel
+path: ../pv
+train: images/train
+val: images/train
